@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_brown">#FF3E1F0D</color>
+    <color name="brand_brown_light">#FF6B3A2A</color>
+    <color name="gold">#FFFFD700</color>
+    <color name="gold_dark">#FFCCA600</color>
+    <color name="bg_cream">#FFFFF8F0</color>
+    <color name="text_dark">#FF1A0A00</color>
+    <color name="text_muted">#88774936</color>
+    <color name="green_dark">#FF1B4332</color>
+    <color name="navy">#FF1A1A4E</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

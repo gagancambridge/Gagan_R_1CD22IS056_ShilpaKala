@@ -1,0 +1,14 @@
+
+# ShilpaKala Rebuilt
+
+Open THIS folder directly in Android Studio.
+
+Requirements:
+- Android Studio Hedgehog or newer
+- SDK 34
+- JDK 17
+
+Then:
+Build -> Sync Project with Gradle Files
+
+Run the app using emulator or Android phone.

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shilpa-Kala</string>
+    <string name="app_name_kannada">ಶಿಲ್ಪ-ಕಲಾ</string>
+    <string name="tagline">Digital Portfolio for Karnataka Artisans</string>
+    <string name="handmade_label">Handmade in Karnataka</string>
+    <string name="brand_label">🇮🇳 Handmade in Karnataka</string>
+    <string name="capture_product">Capture Product</string>
+    <string name="my_gallery">My Gallery</string>
+    <string name="artisan_profile">Artisan Profile</string>
+    <string name="apply_branding">Apply Branding</string>
+    <string name="save_share">Save &amp; Share</string>
+    <string name="product_name_hint">Product Name (e.g., Giraffe Toy)</string>
+    <string name="price_hint">Price (₹) — leave blank to hide</string>
+</resources>

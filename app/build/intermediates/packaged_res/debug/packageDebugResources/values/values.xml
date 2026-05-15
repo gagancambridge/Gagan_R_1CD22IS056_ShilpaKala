@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_cream">#FFFFF8F0</color>
+    <color name="black">#FF000000</color>
+    <color name="brand_brown">#FF3E1F0D</color>
+    <color name="brand_brown_light">#FF6B3A2A</color>
+    <color name="gold">#FFFFD700</color>
+    <color name="gold_dark">#FFCCA600</color>
+    <color name="green_dark">#FF1B4332</color>
+    <color name="navy">#FF1A1A4E</color>
+    <color name="text_dark">#FF1A0A00</color>
+    <color name="text_muted">#88774936</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Shilpa-Kala</string>
+    <string name="app_name_kannada">ಶಿಲ್ಪ-ಕಲಾ</string>
+    <string name="apply_branding">Apply Branding</string>
+    <string name="artisan_profile">Artisan Profile</string>
+    <string name="brand_label">🇮🇳 Handmade in Karnataka</string>
+    <string name="capture_product">Capture Product</string>
+    <string name="handmade_label">Handmade in Karnataka</string>
+    <string name="my_gallery">My Gallery</string>
+    <string name="price_hint">Price (₹) — leave blank to hide</string>
+    <string name="product_name_hint">Product Name (e.g., Giraffe Toy)</string>
+    <string name="save_share">Save &amp; Share</string>
+    <string name="tagline">Digital Portfolio for Karnataka Artisans</string>
+    <style name="Theme.ShilpaKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_brown</item>
+        <item name="colorPrimaryVariant">@color/brand_brown_light</item>
+        <item name="colorOnPrimary">@color/gold</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_dark</item>
+        <item name="colorOnSecondary">@color/brand_brown</item>
+        <item name="android:statusBarColor">@color/brand_brown</item>
+    </style>
+    <style name="Theme.ShilpaKala.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/brand_brown</item>
+        <item name="android:statusBarColor">@color/brand_brown</item>
+        <item name="android:navigationBarColor">@color/brand_brown</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+</resources>

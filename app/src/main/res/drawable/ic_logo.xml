@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,10 A50,50 0 1,1 59.999,10 Z" />
+
+    <!-- Pot body -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M35,75 Q30,55 40,45 L80,45 Q90,55 85,75 Q80,90 60,92 Q40,90 35,75 Z" />
+
+    <!-- Pot neck -->
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M45,45 Q47,38 60,36 Q73,38 75,45 Z" />
+
+    <!-- Pot rim -->
+    <path
+        android:fillColor="#CD853F"
+        android:pathData="M43,36 Q60,30 77,36 L75,40 Q60,34 45,40 Z" />
+
+    <!-- Decorative band -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M36,65 Q80,60 84,65 Q80,70 36,70 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1" />
+
+    <!-- Handle left -->
+    <path
+        android:fillColor="#8B4513"
+        android:strokeColor="#8B4513"
+        android:strokeWidth="2"
+        android:pathData="M33,55 Q22,60 25,70 Q28,78 35,75"
+        android:fillAlpha="0" />
+
+    <!-- Handle right -->
+    <path
+        android:fillColor="#8B4513"
+        android:strokeColor="#8B4513"
+        android:strokeWidth="2"
+        android:pathData="M87,55 Q98,60 95,70 Q92,78 85,75"
+        android:fillAlpha="0" />
+
+    <!-- Leaf decoration -->
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M55,50 Q60,44 65,50 Q60,54 55,50 Z" />
+
+</vector>

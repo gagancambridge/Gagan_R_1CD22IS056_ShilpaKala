@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ShilpaKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_brown</item>
+        <item name="colorPrimaryVariant">@color/brand_brown_light</item>
+        <item name="colorOnPrimary">@color/gold</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_dark</item>
+        <item name="colorOnSecondary">@color/brand_brown</item>
+        <item name="android:statusBarColor">@color/brand_brown</item>
+    </style>
+
+    <style name="Theme.ShilpaKala.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/brand_brown</item>
+        <item name="android:statusBarColor">@color/brand_brown</item>
+        <item name="android:navigationBarColor">@color/brand_brown</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+
+</resources>
